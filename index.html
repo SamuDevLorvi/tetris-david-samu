@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+     <head>
+          <meta charset="UTF-8" />
+          <meta
+               name="viewport"
+               content="width=device-width, initial-scale=1.0"
+          />
+          <title>Tetris</title>
+          <link rel="stylesheet" href="./styles.css" />
+          <!-- defer hace que el script se ejecute después de leer el HTML. -->
+          <script src="./main.js" defer></script>
+     </head>
+     <body>
+          <main class="main-container">
+               <h1 class="title">TETRIS</h1>
+               <div class="game-container">
+                    <canvas id="game-canvas" width="300" height="600">
+                         Tu navegador no permite mostrar Canvas.
+                    </canvas>
+
+                    <aside class="info-container">
+                         <div class="mini-container">
+                              <h2>Siguiente pieza:</h2>
+                              <p>T</p>
+                         </div>
+                         <div class="mini-container">
+                              <h2>Puntos:</h2>
+                              <p>0</p>
+                         </div>
+                         <div class="mini-container">
+                              <h2>Líneas:</h2>
+                              <p>0</p>
+                         </div>
+                         <div class="mini-container">
+                              <h2>Nivel</h2>
+                              <p>1</p>
+                         </div>
+                    </aside>
+               </div>
+          </main>
+     </body>
+</html>

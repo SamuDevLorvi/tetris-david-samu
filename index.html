@@ -14,6 +14,28 @@
      <body>
           <main class="main-container">
                <h1 class="title">TETRIS</h1>
+
+                         <section id="menu-screen" class="screen">
+               <button id="start-button" class="button" type="button">Empezar Partida</button>
+               <button id="controls-button" class="button" type="button">Controles</button>
+          </section>
+
+          <section id="controls-screen" class="screen hidden">
+               <h2>Instrucciones del juego</h2>
+               <p>Coloca y gira las piezas que caen para completar líneas horizontales y sumar puntos sin que lleguen arriba.</p>
+               <ul>
+                    <li>← → : Mover pieza</li>
+                    <li>↑ : Girar pieza </li>
+                    <li>↓: Mantener pulsado para bajar mas rapido </li>
+                    <li>Tecla Espacio : Bajar instantaneamente</li>
+                    <li>P : Pausar/Reanudar</li>
+               </ul>
+               <button id="back-button" class="button" type="button">Volver</button>
+          </section>
+
+                    <section id="game-screen" class="screen hidden">
+               <button id="menu-screen-button" class="button" type="button">Menu Principal</button>
+               
                <div class="game-container">
                     <canvas id="game-canvas" width="300" height="600">
                          Tu navegador no permite mostrar Canvas.
@@ -38,6 +60,7 @@
                          </div>
                     </aside>
                </div>
+                    </section>
           </main>
      </body>
 </html>

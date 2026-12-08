@@ -1,3 +1,34 @@
+
+const menuScreen = document.querySelector("#menu-screen")
+const controlsScreen = document.querySelector("#controls-screen")
+const gameScreen = document.querySelector("#game-screen")
+const backButton = document.querySelector("#back-button")
+const startButton = document.querySelector("#start-button")
+const controlsButton = document.querySelector("#controls-button")
+const menuButton = document.querySelector("#menu-screen-button")
+
+startButton.addEventListener("click",()=>{
+     gameScreen.classList.remove("hidden")
+     menuScreen.classList.add("hidden")
+})
+
+controlsButton.addEventListener("click",()=>{
+     controlsScreen.classList.remove("hidden")
+     menuScreen.classList.add("hidden")
+})
+
+backButton.addEventListener("click",()=>{
+     controlsScreen.classList.add("hidden")
+     menuScreen.classList.remove("hidden")
+})
+
+menuButton.addEventListener("click",()=>{
+     gameScreen.classList.add("hidden")
+     menuScreen.classList.remove("hidden")
+})
+
+
+
 const canvas = document.getElementById("game-canvas");
 const ctx = canvas.getContext("2d");
 const cellsize = 30;
